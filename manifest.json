@@ -1,0 +1,11 @@
+[
+  {
+    "display_name": "MovieBox Web",
+    "value": "movieBoxWeb",
+    "version": "2.10",
+    "hasSettings": true,
+    "icon": "assets/movieBoxWeb.png",
+    "type": "global",
+    "disabled": false
+  }
+]
